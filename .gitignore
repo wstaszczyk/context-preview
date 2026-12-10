@@ -1,0 +1,17 @@
+# Xcode build output
+app/ContextPreview/build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Local session handoff notes (working state, not project docs)
+.handoff/
+
+# Private: discovery records, evals and personal agent notes stay on this Mac only
+supersprint/
+evals/
+CLAUDE.local.md
+e1-watch-log.tsv
